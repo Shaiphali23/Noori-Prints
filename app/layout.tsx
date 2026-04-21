@@ -5,7 +5,7 @@ export const metadata = {
   description: 'Premium Banarasi Silk Sarees – Wholesale & Retail. Trusted name with elegant collections for weddings, festivals & special occasions.',
 };
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="hi">
       <body>
